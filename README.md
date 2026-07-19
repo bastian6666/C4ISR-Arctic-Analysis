@@ -9,9 +9,9 @@ Google Earth Engine starter scripts for:
 
 ## Files
 
-- `/home/runner/work/C4ISR-Arctic-Analysis/C4ISR-Arctic-Analysis/gee/sentinel2_signature.js`
-- `/home/runner/work/C4ISR-Arctic-Analysis/C4ISR-Arctic-Analysis/gee/lst_workflow.js`
-- `/home/runner/work/C4ISR-Arctic-Analysis/C4ISR-Arctic-Analysis/gee/ccdc_sentinel2.js`
+- `gee/sentinel2_signature.js`
+- `gee/lst_workflow.js`
+- `gee/ccdc_sentinel2.js`
 
 ## How to use
 
