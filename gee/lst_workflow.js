@@ -88,7 +88,7 @@ Map.addLayer(s2Composite, {
 Map.addLayer(ndvi, {
   min: -0.2,
   max: 0.9,
-  palette: ['brown', 'yellow', 'green']
+  palette: ['8B4513', 'FFFF00', '008000']
 }, 'NDVI');
 Map.addLayer(lst, {
   min: -10,
